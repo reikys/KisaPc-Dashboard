@@ -1,0 +1,241 @@
+{
+  "Tool": "KisaPc 2.0.4",
+  "Computer": "SAMPLE-A",
+  "SavedAt": "2026-11-01 11:00:00",
+  "Items": [
+    {
+      "Id": "PC-01",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Current": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-02",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-03",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Current": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-04",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Current": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-05",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Current": {
+        "Status": "취약",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-06",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-07",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-08",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-09",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-10",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-11",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-12",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-13",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-14",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-15",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-16",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-17",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-18",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Current": {
+        "Status": "양호",
+        "Error": null
+      },
+      "Remediation": null
+    }
+  ]
+}

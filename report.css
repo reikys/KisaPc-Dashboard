@@ -1,0 +1,22 @@
+:root{--ink:#132f35;--rule:#d7dfdb;--green:#106854;--red:#b43d2a;--gold:#865704;--muted:#516874}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f0;color:var(--ink);font:15px/1.55 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:32px 5%}
+header,h2{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px}
+header{border-top:5px solid;padding:14px 0;color:var(--green);font-size:13px}
+b,small,dd{font-family:Menlo,Consolas,monospace;letter-spacing:.035em}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.2;letter-spacing:-.05em;margin:32px 0 8px}
+p,small,footer,dt:last-child{color:var(--muted);font-size:13px}
+dl{display:grid;grid-template-columns:repeat(4,1fr);margin:28px 0 44px;background:var(--ink);color:#fff;padding:8px}
+dl div{padding:15px}dt:last-child{color:#ccdcd8}dd{margin:4px 0;font-size:clamp(22px,3vw,33px);font-weight:700;letter-spacing:-.03em}
+dl div:nth-child(2) dd{color:#ffab8f}dl div:last-child dd{color:#90e0c0}
+h2{margin:30px 0 12px;font-size:21px;letter-spacing:-.04em}h2 small{font:400 13px "Malgun Gothic",sans-serif}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:625px;background:white;text-align:right;font-size:14px}
+th,td{border-bottom:1px solid var(--rule);padding:9px 13px}thead th{background:#e7ece7;border-top:2px solid var(--ink)}
+th:first-child,th:nth-child(2){text-align:left}th small{margin-right:10px}tbody tr:hover{background:#f1f7ed}
+.ok{color:var(--green)}.bad{color:var(--red);font-weight:700}.err{color:var(--gold)}.na{color:var(--muted)}
+.bar{display:flex;min-width:100px;height:10px;gap:2px}.bar i{background:currentColor}.bar .na{background:#b9c7ce}
+.hosts{text-align:left;min-width:730px}.hosts th,.hosts td{overflow-wrap:anywhere;max-width:180px}.hosts td:nth-child(2){white-space:nowrap}
+footer{margin:22px 0;border-top:2px solid var(--ink);padding:16px 0}
+@media(max-width:760px){dl{grid-template-columns:1fr 1fr}dl div{padding:10px}main{padding:18px 4%}}
+@media print{body{background:white}main{padding:0}.scroll{overflow:visible}table,.hosts{min-width:0;font-size:10px}td,th{padding:4px}dl{color:var(--ink);background:white;border:1px solid}dl div dd,dl div dt{color:var(--ink)!important}tr{break-inside:avoid}.bar{min-width:40px;print-color-adjust:exact}}
